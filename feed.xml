@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>New Hope Rising Church — Sermons</title>
+    <link>https://www.youtube.com/@newhoperising2292</link>
+    <atom:link href="https://salz808.github.io/nhr-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</description>
+    <language>en-us</language>
+    <copyright>New Hope Rising Church</copyright>
+    <lastBuildDate>Mon, 30 Nov 2026 23:59:32 +0000</lastBuildDate>
+    <itunes:author>New Hope Rising Church</itunes:author>
+    <itunes:summary>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>New Hope Rising Church</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://salz808.github.io/nhr-podcast/cover.jpg"/>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Christianity"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=eM2OLm4qI7Y</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=eM2OLm4qI7Y</guid>
+      <pubDate>Mon, 24 Aug 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260823-eM2OLm4qI7Y.mp3" length="29846973" type="audio/mpeg"/>
+      <itunes:duration>1:22:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/eM2OLm4qI7Y/maxresdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=NOb3n9adWrQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NOb3n9adWrQ</guid>
+      <pubDate>Mon, 17 Aug 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260816-NOb3n9adWrQ.mp3" length="14272077" type="audio/mpeg"/>
+      <itunes:duration>0:39:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/NOb3n9adWrQ/maxresdefault.jpg"/>
+    </item>
+  </channel>
+</rss>
