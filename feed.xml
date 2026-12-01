@@ -7,7 +7,7 @@
     <description>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</description>
     <language>en-us</language>
     <copyright>New Hope Rising Church</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 00:07:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:17:58 +0000</lastBuildDate>
     <itunes:author>New Hope Rising Church</itunes:author>
     <itunes:summary>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</itunes:summary>
     <itunes:owner>
@@ -29,6 +29,28 @@
       <itunes:duration>1:33:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i.ytimg.com/vi/_YjxV5sAMbY/maxresdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=-OMIdSQ_9Oo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-OMIdSQ_9Oo</guid>
+      <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260920--OMIdSQ_9Oo.mp3" length="31498941" type="audio/mpeg"/>
+      <itunes:duration>1:27:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/-OMIdSQ_9Oo/maxresdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=v01kIZ0g6yA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=v01kIZ0g6yA</guid>
+      <pubDate>Sun, 30 Aug 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260830-v01kIZ0g6yA.mp3" length="4973277" type="audio/mpeg"/>
+      <itunes:duration>0:13:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/v01kIZ0g6yA/maxresdefault.jpg"/>
     </item>
     <item>
       <title>Sunday Worship Experience</title>
