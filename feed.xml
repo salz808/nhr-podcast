@@ -7,7 +7,7 @@
     <description>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</description>
     <language>en-us</language>
     <copyright>New Hope Rising Church</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 01:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:20:51 +0000</lastBuildDate>
     <itunes:author>New Hope Rising Church</itunes:author>
     <itunes:summary>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</itunes:summary>
     <itunes:owner>
@@ -21,6 +21,17 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=1NYmmbOWca4</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1NYmmbOWca4</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20261129-1NYmmbOWca4.mp3" length="35600493" type="audio/mpeg"/>
+      <itunes:duration>1:38:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/1NYmmbOWca4/maxresdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sunday Worship Experience</title>
       <link>https://www.youtube.com/watch?v=_YjxV5sAMbY</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=_YjxV5sAMbY</guid>
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
@@ -32,6 +43,17 @@
     </item>
     <item>
       <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=-nqzy5IoJC8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-nqzy5IoJC8</guid>
+      <pubDate>Mon, 09 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20261108--nqzy5IoJC8.mp3" length="37961373" type="audio/mpeg"/>
+      <itunes:duration>1:45:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/-nqzy5IoJC8/maxresdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sunday Worship Experience</title>
       <link>https://www.youtube.com/watch?v=4AV6LRdpHhY</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=4AV6LRdpHhY</guid>
       <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
@@ -40,6 +62,17 @@
       <itunes:duration>1:25:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://i.ytimg.com/vi/4AV6LRdpHhY/maxresdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=KxFnoDJPGGQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=KxFnoDJPGGQ</guid>
+      <pubDate>Mon, 12 Oct 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20261011-KxFnoDJPGGQ.mp3" length="3670016" type="audio/mpeg"/>
+      <itunes:duration>1:19:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/KxFnoDJPGGQ/maxresdefault.jpg"/>
     </item>
     <item>
       <title>Sunday Worship Experience</title>
