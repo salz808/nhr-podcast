@@ -7,7 +7,7 @@
     <description>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</description>
     <language>en-us</language>
     <copyright>New Hope Rising Church</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 01:20:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:35:36 +0000</lastBuildDate>
     <itunes:author>New Hope Rising Church</itunes:author>
     <itunes:summary>Sermons from New Hope Rising Church in Flagstaff, Arizona. Sunday services begin at 10:00 am. Audio from the church&#x27;s Sunday services and sermon uploads.</itunes:summary>
     <itunes:owner>
@@ -76,6 +76,17 @@
     </item>
     <item>
       <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=dlEG13KVN38</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=dlEG13KVN38</guid>
+      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260928-dlEG13KVN38.mp3" length="25258125" type="audio/mpeg"/>
+      <itunes:duration>1:10:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://i.ytimg.com/vi/dlEG13KVN38/maxresdefault.jpg"/>
+    </item>
+    <item>
+      <title>Sunday Worship Experience</title>
       <link>https://www.youtube.com/watch?v=-OMIdSQ_9Oo</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=-OMIdSQ_9Oo</guid>
       <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
@@ -130,63 +141,26 @@
       <itunes:image href="https://i.ytimg.com/vi/NOb3n9adWrQ/maxresdefault.jpg"/>
     </item>
     <item>
-      <title>10 Steps to Deliverance - TJ O&#x27;Donnell - 4.11.26</title>
-      <link>https://www.youtube.com/watch?v=_DC5zTBCqrc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=_DC5zTBCqrc</guid>
-      <pubDate>Wed, 15 Apr 2026 12:00:00 +0000</pubDate>
-      <description>10 Steps to Deliverance - TJ O&#x27;Donnell - 4.11.26</description>
-      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260415-_DC5zTBCqrc.mp3" length="41383533" type="audio/mpeg"/>
-      <itunes:duration>1:54:57</itunes:duration>
+      <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=POr6Q0QlKaw</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=POr6Q0QlKaw</guid>
+      <pubDate>Mon, 03 Aug 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260803-POr6Q0QlKaw.mp3" length="23170557" type="audio/mpeg"/>
+      <itunes:duration>1:04:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i.ytimg.com/vi/_DC5zTBCqrc/hq720.jpg"/>
+      <itunes:image href="https://i.ytimg.com/vi/POr6Q0QlKaw/maxresdefault.jpg"/>
     </item>
     <item>
-      <title>Sunday Service</title>
-      <link>https://www.youtube.com/watch?v=rlsQNpiQDnQ</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=rlsQNpiQDnQ</guid>
-      <pubDate>Sun, 30 Mar 2025 12:00:00 +0000</pubDate>
-      <description>Yokes-Strongholds-Blessings and Curses
-03/30/2025</description>
-      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20250330-rlsQNpiQDnQ.mp3" length="28200909" type="audio/mpeg"/>
-      <itunes:duration>1:18:20</itunes:duration>
+      <title>Sunday Worship Experience</title>
+      <link>https://www.youtube.com/watch?v=f7JS4NPVPv0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=f7JS4NPVPv0</guid>
+      <pubDate>Mon, 27 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Sunday Worship Experience</description>
+      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20260727-f7JS4NPVPv0.mp3" length="19278525" type="audio/mpeg"/>
+      <itunes:duration>0:53:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i.ytimg.com/vi/rlsQNpiQDnQ/maxresdefault.jpg"/>
-    </item>
-    <item>
-      <title>Ordination Service</title>
-      <link>https://www.youtube.com/watch?v=udlafSw6eRY</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=udlafSw6eRY</guid>
-      <pubDate>Sun, 23 Mar 2025 12:00:00 +0000</pubDate>
-      <description>03/23/2025</description>
-      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20250323-udlafSw6eRY.mp3" length="27750765" type="audio/mpeg"/>
-      <itunes:duration>1:17:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i.ytimg.com/vi/udlafSw6eRY/maxresdefault.jpg"/>
-    </item>
-    <item>
-      <title>Sunday Service</title>
-      <link>https://www.youtube.com/watch?v=f78YhXi7RNM</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=f78YhXi7RNM</guid>
-      <pubDate>Sun, 16 Mar 2025 12:00:00 +0000</pubDate>
-      <description>03/16/2025
-Guest Pastor- Pastor Fernando
-Worship &amp; Miracles</description>
-      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20250316-f78YhXi7RNM.mp3" length="25510269" type="audio/mpeg"/>
-      <itunes:duration>1:10:52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i.ytimg.com/vi/f78YhXi7RNM/maxresdefault.jpg"/>
-    </item>
-    <item>
-      <title>Sunday Service</title>
-      <link>https://www.youtube.com/watch?v=MKPfzqeSAKk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=MKPfzqeSAKk</guid>
-      <pubDate>Sun, 09 Mar 2025 12:00:00 +0000</pubDate>
-      <description>03/09/2025
-Exposing The Witching Hour Part 3</description>
-      <enclosure url="https://salz808.github.io/nhr-podcast/episodes/20250309-MKPfzqeSAKk.mp3" length="31917549" type="audio/mpeg"/>
-      <itunes:duration>1:28:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://i.ytimg.com/vi/MKPfzqeSAKk/maxresdefault.jpg"/>
+      <itunes:image href="https://i.ytimg.com/vi/f7JS4NPVPv0/maxresdefault.jpg"/>
     </item>
   </channel>
 </rss>
